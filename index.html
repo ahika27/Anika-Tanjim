@@ -7,17 +7,14 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <div class="container">
-
         <header>
             <h1>My To-Do List</h1>
             <p>Organize your daily tasks</p>
         </header>
-
         <section>
             <form id="task-form">
-                <input
+                <input 
                     type="text"
                     id="task-input"
                     placeholder="Enter a new task"
@@ -25,33 +22,21 @@
                 >
                 <button type="submit">Add Task</button>
             </form>
-
-            <p id="form-message" role="alert"></p>
+            <p id="form-message"
+               role="alert"></p>
         </section>
-
         <section class="task-selection">
-
             <h2>My Tasks</h2>
-
             <p id="task-count">0 of 0 completed</p>
-
-            <p id="loading-message" role="status" hidden>
-                Loading tasks...
-            </p>
-
-            <p id="error-message" role="alert" hidden></p>
-
-            <p id="empty-message" hidden>
-                No tasks available. Add a new task!
-            </p>
-
-            <ul id="task-list"></ul>
-
+            <p id="loading-message"
+               role="status" hidden>Loading tasks...</p>
+            <p id="error-message"
+                role="alert" hidden>Failed to load tasks. Please try again.</p>
+            <p id="empty-message" hidden>No tasks available. Add a new task!</p>
+            <ul id="task-list"></ul>    
+        
         </section>
-
     </div>
-
     <script type="module" src="js/main.js"></script>
-
 </body>
 </html>
