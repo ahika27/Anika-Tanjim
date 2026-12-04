@@ -4,7 +4,7 @@ export async function fetchTasks()
     try{
         const response=await fetch(API_URL);
         if(!response.ok){
-            throw new error("Failed to load tasks.Please try again.");
+            throw new Error("Failed to load tasks.Please try again.");
         }
         const data = await response.json();
         return data;
